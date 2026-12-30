@@ -4,7 +4,7 @@
 
 Elige un juego de Game Boy Advance, marca los trucos que quieras usar y arráncalo desde TWiLight Menu++. Trucos GBA identifica la edición del juego, prepara los archivos en la tarjeta SD y abre GBARunner3.
 
-**Para empezar, busca `TrucosGBA.nds` y comprueba que la pantalla indique 5.4.1.** Si tienes el proyecto completo, el archivo correcto está en `Prueba-5.4.1/TrucosGBA.nds`. El ejecutable de la raíz del proyecto pertenece a una versión anterior.
+**Para empezar, busca `TrucosGBA.nds` y comprueba que la pantalla indique 5.4.1.** Si tienes el proyecto completo, el archivo correcto está en `https://github.com/esaumm/TrucosGBA/releases/tag/v5.4.1`. El ejecutable de la raíz del proyecto pertenece a una versión anterior.
 
 > **Antes de probar trucos**, guarda en el ordenador una copia de tus archivos `.sav` y, si ya existe, de la carpeta `TrucosGBA`. Si esperabas continuar una partida y el programa propone empezar de cero, pulsa **B** y revisa el apartado de guardados.
 
